@@ -1,0 +1,7 @@
+Moderator,Model,Test,QM,df,p_value
+Concentration,Two-way,"Habitat × M interaction (single term, df=1; identical to slope-difference test)",1.3503468102080687,1,0.2452174961362468
+Concentration,Three-way,"Habitat × M × Endpoint (omnibus, all three-way terms = 0)",75.22928218386225,5,8.33237954262255e-15
+Duration,Two-way,"Habitat × M interaction (single term, df=1; identical to slope-difference test)",7.1431911939426955,1,0.007524913341125355
+Duration,Three-way,"Habitat × M × Endpoint (omnibus, all three-way terms = 0)",10.13542208491938,5,0.07148780587792636
+Particle size,Two-way,"Habitat × M interaction (single term, df=1; identical to slope-difference test)",5.6662768468084295,1,0.01729412349176033
+Particle size,Three-way,"Habitat × M × Endpoint (omnibus, all three-way terms = 0)",3.2351522708754055,4,0.519272032873211

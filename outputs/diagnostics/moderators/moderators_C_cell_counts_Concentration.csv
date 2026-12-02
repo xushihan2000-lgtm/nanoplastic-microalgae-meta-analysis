@@ -1,0 +1,13 @@
+Habitat,Endpoint,n_studies,n_effects
+freshwater,Growth,4,33
+freshwater,Photosynthesis,14,206
+freshwater,ROS,6,37
+freshwater,Antioxidant defence,14,300
+freshwater,Energy metabolism,1,12
+freshwater,Nutrient-related responses,5,101
+marine,Growth,6,83
+marine,Photosynthesis,8,141
+marine,ROS,6,77
+marine,Antioxidant defence,10,242
+marine,Energy metabolism,2,34
+marine,Nutrient-related responses,3,21

@@ -1,0 +1,80 @@
+Endpoint,StudyID,Fold
+Growth,S2,5
+Growth,S3,3
+Growth,S5,2
+Growth,S7,3
+Growth,S8,4
+Growth,S13,2
+Growth,S17,1
+Growth,S20,4
+Growth,S28,5
+Growth,S39,1
+Photosynthesis,S5,2
+Photosynthesis,S6,5
+Photosynthesis,S8,1
+Photosynthesis,S11,3
+Photosynthesis,S12,3
+Photosynthesis,S13,1
+Photosynthesis,S14,5
+Photosynthesis,S16,2
+Photosynthesis,S15,4
+Photosynthesis,S18,5
+Photosynthesis,S21,4
+Photosynthesis,S24,2
+Photosynthesis,S25,1
+Photosynthesis,S26,1
+Photosynthesis,S28,3
+Photosynthesis,S30,4
+Photosynthesis,S33,5
+Photosynthesis,S34,2
+Photosynthesis,S35,1
+Photosynthesis,S36,4
+Photosynthesis,S38,3
+Photosynthesis,S40,2
+ROS,S2,2
+ROS,S3,2
+ROS,S4,1
+ROS,S5,5
+ROS,S6,3
+ROS,S8,3
+ROS,S11,4
+ROS,S13,5
+ROS,S17,1
+ROS,S20,1
+ROS,S28,4
+ROS,S37,2
+Antioxidant defence,S1,5
+Antioxidant defence,S3,2
+Antioxidant defence,S4,2
+Antioxidant defence,S6,4
+Antioxidant defence,S8,3
+Antioxidant defence,S9,5
+Antioxidant defence,S10,4
+Antioxidant defence,S11,2
+Antioxidant defence,S17,3
+Antioxidant defence,S19,1
+Antioxidant defence,S20,5
+Antioxidant defence,S22,4
+Antioxidant defence,S23,3
+Antioxidant defence,S25,4
+Antioxidant defence,S26,3
+Antioxidant defence,S27,3
+Antioxidant defence,S28,4
+Antioxidant defence,S29,2
+Antioxidant defence,S31,2
+Antioxidant defence,S32,5
+Antioxidant defence,S34,1
+Antioxidant defence,S36,1
+Antioxidant defence,S37,1
+Antioxidant defence,S40,1
+Energy metabolism,S3,3
+Energy metabolism,S9,1
+Energy metabolism,S37,2
+Nutrient-related responses,S1,4
+Nutrient-related responses,S6,5
+Nutrient-related responses,S9,3
+Nutrient-related responses,S10,2
+Nutrient-related responses,S22,1
+Nutrient-related responses,S27,1
+Nutrient-related responses,S29,3
+Nutrient-related responses,S32,2

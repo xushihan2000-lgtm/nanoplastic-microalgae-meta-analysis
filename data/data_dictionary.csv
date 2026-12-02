@@ -1,0 +1,53 @@
+column,description
+Study,Full paper title
+Author,First author
+Country,Country
+Year,Publication year
+Polymer,Polymer type
+Time,Exposure duration (days)
+TimeGroup,Duration group (as reported)
+Habitat,Habitat (freshwater/marine)
+Species,Species
+Phylum,Phylum
+Concentration,Exposure concentration (mg/L)
+ConcentrationGroup,Concentration group (as reported)
+Variable,Measured variable (as reported)
+n_c,Control group sample size
+mean_c,Control group mean
+sd_c,Control dispersion (SD; SE studies already corrected by x sqrt(n))
+n_e,Treatment group sample size
+mean_e,Treatment group mean
+sd_e,Treatment dispersion (SD; same correction as control)
+Temperature,Exposure temperature (deg C)
+Size,Particle size (nm; nominal primary size)
+SizeGroup,Size group (as reported)
+Endpoint_raw,Source worksheet of the endpoint
+Endpoint,Physiological endpoint class (6 classes)
+Study_key,Lowercase title key
+Sheet_row,Row number in source sheet (for Excel cross-check)
+StudyID,Global study ID (S1-S40)
+yi,Hedges' g effect size
+vi,Effect size variance
+abs_yi,|g|
+EffectID,Global effect size ID
+log_Concentration,log10 concentration
+log_Time,log10 duration
+log_Size,log10 size
+Variable_raw,Measured variable (verbatim)
+Variable_clean,Measured variable (normalized)
+ExperimentID,Candidate experiment ID (Study x Species x Polymer x Size x Temperature)
+ControlGroupID,Shared control group ID
+cv_c,Control coefficient of variation
+cv_e,Treatment coefficient of variation
+flag_extreme_5,Flag: |g| >= 5
+flag_extreme_3,Flag: |g| >= 3
+flag_tiny_cv,Flag: CV < 2%
+flag_small_n,Flag: n <= 3
+Direction_class,Direction interpretation
+audit_action,Audit decision
+audit_note,Audit note
+flag_se_ambiguous,Flag: S7 SE/SD ambiguous
+flag_dispersion_unspecified,Flag: S39 dispersion unspecified
+sd_c_original,sd_c before correction (SE studies only)
+sd_e_original,sd_e before correction (SE studies only)
+yi_original,yi before correction (SE studies only)

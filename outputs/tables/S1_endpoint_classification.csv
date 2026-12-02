@@ -1,0 +1,32 @@
+Physiological_endpoint,Physiological_variable,Unit,Biological_interpretation
+Growth,Cell density,,"Cell abundance, biomass accumulation or growth performance"
+Growth,Cell viability,,"Cell abundance, biomass accumulation or growth performance"
+Growth,Growth,,"Cell abundance, biomass accumulation or growth performance"
+Growth,Relative growth rate,,"Cell abundance, biomass accumulation or growth performance"
+Photosynthesis,Chlorophyll a,,"Photosynthetic pigments, photosystem efficiency or light-harvesting capacity"
+Photosynthesis,Photosynthesis,,"Photosynthetic pigments, photosystem efficiency or light-harvesting capacity"
+Photosynthesis,Photosynthetic efficiency,,"Photosynthetic pigments, photosystem efficiency or light-harvesting capacity"
+ROS,ROS,,Reactive oxygen species production or oxidative stress levels
+Antioxidant defence,Antioxidant ability,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,CAT,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,GPx,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,GR,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,GSH,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,GSSG,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,GST,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,LDH,,Lactate dehydrogenase (membrane damage marker)
+Antioxidant defence,LPO%,,Lipid peroxidation (oxidative damage marker)
+Antioxidant defence,MDA,,Lipid peroxidation (oxidative damage marker)
+Antioxidant defence,POD,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,POX,,Enzymatic or non-enzymatic antioxidant response systems
+Antioxidant defence,SOD,,Enzymatic or non-enzymatic antioxidant response systems
+Energy metabolism,Ca2+/Mg2+ATPase,,Cellular energy metabolism and ATP-related processes
+Energy metabolism,Na+/K+ATPase,,Cellular energy metabolism and ATP-related processes
+Energy metabolism,TMRM,,Cellular energy metabolism and ATP-related processes
+Energy metabolism,relative content of Ca,,Cellular energy metabolism and ATP-related processes
+Nutrient-related responses,EPS,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"
+Nutrient-related responses,Protein content,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"
+Nutrient-related responses,Soluble polysaccharide,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"
+Nutrient-related responses,Soluble protein,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"
+Nutrient-related responses,TP,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"
+Nutrient-related responses,proline content,,"Nutrient allocation, protein, carbohydrate, or lipid-related cellular responses"

@@ -1,0 +1,37 @@
+Specification,Endpoint,contrast,same_sign_as_primary
+Primary model,Growth,2.332816855790053,TRUE
+Primary model,Photosynthesis,2.2006300705294985,TRUE
+Primary model,ROS,2.769827621009739,TRUE
+Primary model,Antioxidant defence,1.6169485670147437,TRUE
+Primary model,Energy metabolism,6.043784038463644,TRUE
+Primary model,Nutrient-related responses,-2.4033227190950206,TRUE
+"g-independent v, rho = 0",Growth,5.223349567513124,TRUE
+"g-independent v, rho = 0",Photosynthesis,3.462146599157295,TRUE
+"g-independent v, rho = 0",ROS,3.252399912113188,TRUE
+"g-independent v, rho = 0",Antioxidant defence,6.360828469288595,TRUE
+"g-independent v, rho = 0",Energy metabolism,13.515267209272608,TRUE
+"g-independent v, rho = 0",Nutrient-related responses,-0.5082322109276793,TRUE
+"g-independent v, working rho = 0.5",Growth,5.222866086813441,TRUE
+"g-independent v, working rho = 0.5",Photosynthesis,3.462084862334683,TRUE
+"g-independent v, working rho = 0.5",ROS,3.2526880244764422,TRUE
+"g-independent v, working rho = 0.5",Antioxidant defence,6.361142125402649,TRUE
+"g-independent v, working rho = 0.5",Energy metabolism,13.515686209088674,TRUE
+"g-independent v, working rho = 0.5",Nutrient-related responses,-0.5076657062048318,TRUE
+"g-independent v, working rho = 0.9",Growth,5.223375838185409,TRUE
+"g-independent v, working rho = 0.9",Photosynthesis,3.4621499566803053,TRUE
+"g-independent v, working rho = 0.9",ROS,3.2523842544632284,TRUE
+"g-independent v, working rho = 0.9",Antioxidant defence,6.360811424617962,TRUE
+"g-independent v, working rho = 0.9",Energy metabolism,13.51524443883877,TRUE
+"g-independent v, working rho = 0.9",Nutrient-related responses,-0.5082629995789274,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),Growth,2.9500367134770915,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),Photosynthesis,1.869636898942265,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),ROS,0.6329723784014414,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),Antioxidant defence,0.20277302636451555,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),Energy metabolism,0.5729930852948995,TRUE
+Aggregated (inverse-variance; variance at rho = 0.5; k = 108),Nutrient-related responses,-2.3267685544258994,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),Growth,3.4390394330992637,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),Photosynthesis,1.971753745911228,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),ROS,0.590971287542359,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),Antioxidant defence,0.18989138061291566,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),Energy metabolism,0.5276626597525604,TRUE
+Aggregated (inverse-variance; variance at rho = 0; k = 108),Nutrient-related responses,-2.4507794764945134,TRUE

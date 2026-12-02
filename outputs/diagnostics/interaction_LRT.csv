@@ -1,0 +1,3 @@
+Test,chisq,df,p
+"Likelihood-ratio test, REML fits (indicative)",57.83092441614008,5,3.408487602527799e-11
+"Likelihood-ratio test, ML refits",35.24199755238442,5,1.3462553293773297e-6

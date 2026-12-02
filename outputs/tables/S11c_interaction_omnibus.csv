@@ -1,0 +1,3 @@
+Inference,statistic,df_num,df_den,p,cr2_df_below_4
+Conventional (QM),35.08383637011793,5,,1.4477819148059757e-6,
+CR2 study-clustered (HTZ),0.6648437469716423,5,3.1350625304006323,0.6775579466524868,TRUE

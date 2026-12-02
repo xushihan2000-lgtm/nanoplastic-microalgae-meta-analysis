@@ -1,0 +1,4 @@
+Moderator,Test,F_stat,df_num,df_den,p_value
+Concentration,"Omnibus Wald of three-way interaction (CR2, HTZ)",4.243366928405864,5,4.910185330454885,0.07107019216879429
+Duration,"Omnibus Wald of three-way interaction (CR2, HTZ)",0.2302291479962805,5,2.9392833513415786,0.9258430336560182
+Particle size,"Omnibus Wald of three-way interaction (CR2, HTZ)",0.07996558072574234,4,4.440853912514533,0.9847373971234772

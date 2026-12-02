@@ -1,0 +1,4 @@
+Moderator,Unit,overlap_lower,overlap_upper,overlap_exists,pct_freshwater_in_overlap,pct_marine_in_overlap
+Concentration,mg/L,0.05,2000,TRUE,99.9,100
+Duration,d,1,26,TRUE,99.1,98.7
+Particle size,nm,20,500,TRUE,100,97.3

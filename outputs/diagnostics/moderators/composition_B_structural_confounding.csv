@@ -1,0 +1,18 @@
+Variable,Level,n_freshwater,n_marine,exclusive_to
+Phylum,Bacillariophyta,0,171,marine
+Phylum,Chlorophyta,615,81,shared
+Phylum,Chrysophyta,3,0,freshwater
+Phylum,Cryptophyta,0,78,marine
+Phylum,Cyanophyta,50,0,freshwater
+Phylum,Dinophyta,0,262,marine
+Phylum,Euglenophyta,21,0,freshwater
+Phylum,Haptophyta,0,6,marine
+Polymer,Aged Ps-NPs,12,0,freshwater
+Polymer,Fluo­rescent PS-NPs,9,0,freshwater
+Polymer,PE-NPs,0,6,marine
+Polymer,PMMA,0,42,marine
+Polymer,PMMA-COOH,0,36,marine
+Polymer,PS-COOH,27,25,shared
+Polymer,PS-NH2,149,65,shared
+Polymer,PS-NPs,487,424,shared
+Polymer,PVC,5,0,freshwater

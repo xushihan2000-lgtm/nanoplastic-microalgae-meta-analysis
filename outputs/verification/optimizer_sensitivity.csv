@@ -1,0 +1,37 @@
+Analysis,Endpoint,contrast,se_cr2,df_cr2,ci_lower_cr2,ci_upper_cr2,p_cr2,changed,table,Moderator,Inference,statistic,df_den,p,slope_diff_marine_minus_freshwater,df,ci_lower,ci_upper,p_exact
+g-dependent v (primary model),Growth,2.038 | 2.038,2.961 | 2.961,5.587 | 5.587,-5.339 | -5.339,9.415 | 9.415,0.5188 | 0.5188,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+g-dependent v (primary model),Photosynthesis,1.686 | 1.686,1.136 | 1.136,24.36 | 24.36,-0.6555 | -0.6555,4.028 | 4.028,0.1504 | 0.1504,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+g-dependent v (primary model),ROS,2.501 | 2.501,2.467 | 2.467,13.45 | 13.45,-2.812 | -2.812,7.813 | 7.813,0.3287 | 0.3287,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+g-dependent v (primary model),Antioxidant defence,1.308 | 1.308,0.9502 | 0.9502,27.28 | 27.28,-0.6412 | -0.6412,3.256 | 3.256,0.18 | 0.18,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+g-dependent v (primary model),Energy metabolism,5.798 | 5.798,2.345 | 2.345,4.629 | 4.628,-0.378 | -0.378,11.97 | 11.97,0.06029 | 0.06029,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+g-dependent v (primary model),Nutrient-related responses,-2.677 | -2.677,2.88 | 2.88,5.414 | 5.414,-9.912 | -9.912,4.559 | 4.559,0.3922 | 0.3922,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",Growth,4.461 | 4.461,7.25 | 7.25,5.4 | 5.401,-13.77 | -13.77,22.69 | 22.69,0.5633 | 0.5633,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",Photosynthesis,1.984 | 1.984,1.939 | 1.939,21.21 | 21.21,-2.047 | -2.047,6.015 | 6.015,0.3178 | 0.3178,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",ROS,2.625 | 2.625,4.145 | 4.145,11.06 | 11.06,-6.492 | -6.492,11.74 | 11.74,0.5394 | 0.5394,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",Antioxidant defence,5.715 | 5.715,2.195 | 2.195,25.23 | 25.23,1.196 | 1.196,10.23 | 10.23,0.01524 | 0.01524,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",Energy metabolism,13 | 13,1.833 | 1.833,0.7814 | 2.922,-33.06 | 7.08,59.06 | 18.92,0.1339 | 0.006283,True,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+"g-independent v, rho = 0",Nutrient-related responses,-1.033 | -1.033,4.452 | 4.452,4.338 | 4.338,-13.02 | -13.02,10.96 | 10.96,0.827 | 0.827,False,S12b_weighting_sensitivity_contrasts,,,,,,,,,,
+,,,,,,,,False,S21b_threeway_omnibus_tests,Concentration,Conventional (QM),67.59 | 67.59,nan | nan,3.251e-13 | 3.252e-13,,,,,
+,,,,,,,,False,S21b_threeway_omnibus_tests,Duration,Conventional (QM),10.32 | 10.32,nan | nan,0.06671 | 0.06671,,,,,
+,,,,,,,,False,S21b_threeway_omnibus_tests,Particle size,Conventional (QM),3.747 | 3.747,nan | nan,0.4413 | 0.4413,,,,,
+,,,,,,,,True,S21b_threeway_omnibus_tests,Concentration,CR2 study-clustered (HTZ),3.902 | 3.877,4.898 | 4.828,0.08282 | 0.08527,,,,,
+,,,,,,,,True,S21b_threeway_omnibus_tests,Duration,CR2 study-clustered (HTZ),0.2315 | 0.2109,2.94 | 2.514,0.9251 | 0.9338,,,,,
+,,,,,,,,True,S21b_threeway_omnibus_tests,Particle size,CR2 study-clustered (HTZ),0.1114 | 0.1273,5.361 | 8.241,0.9734 | 0.9684,,,,,
+,Growth,,1.765 | 1.765,,,,,False,S21c_slope_differences_CR2,Concentration,,,,,-3.212 | -3.212,3.039 | 3.039,-8.787 | -8.787,2.363 | 2.363,0.1651 | 0.1651
+,Photosynthesis,,0.7969 | 0.7969,,,,,False,S21c_slope_differences_CR2,Concentration,,,,,1.51 | 1.51,7.981 | 7.981,-0.3283 | -0.3283,3.349 | 3.349,0.09478 | 0.09478
+,ROS,,1.475 | 1.475,,,,,False,S21c_slope_differences_CR2,Concentration,,,,,1.612 | 1.612,5.636 | 5.636,-2.055 | -2.055,5.278 | 5.278,0.319 | 0.319
+,Antioxidant defence,,1.483 | 1.483,,,,,False,S21c_slope_differences_CR2,Concentration,,,,,0.6997 | 0.6997,8.681 | 8.681,-2.674 | -2.674,4.074 | 4.074,0.6487 | 0.6487
+,Energy metabolism,,2.826 | 2.826,,,,,True,S21c_slope_differences_CR2,Concentration,,,,,7.433 | 7.433,2.059 | 1.961,-4.399 | -4.962,19.26 | 19.83,0.1158 | 0.1217
+,Nutrient-related responses,,1.428 | 1.428,,,,,False,S21c_slope_differences_CR2,Concentration,,,,,-5.571 | -5.571,2.318 | 2.318,-10.97 | -10.97,-0.1683 | -0.1683,0.04692 | 0.04692
+,Growth,,3.624 | 3.624,,,,,False,S21c_slope_differences_CR2,Duration,,,,,-1.344 | -1.344,1.952 | 1.952,-17.31 | -17.31,14.62 | 14.62,0.7472 | 0.7472
+,Photosynthesis,,2.668 | 2.668,,,,,False,S21c_slope_differences_CR2,Duration,,,,,-1.38 | -1.38,7.613 | 7.613,-7.587 | -7.587,4.826 | 4.826,0.6196 | 0.6196
+,ROS,,7.657 | 7.657,,,,,False,S21c_slope_differences_CR2,Duration,,,,,-11.31 | -11.31,2.316 | 2.316,-40.3 | -40.3,17.67 | 17.67,0.2611 | 0.2611
+,Antioxidant defence,,3.371 | 3.371,,,,,False,S21c_slope_differences_CR2,Duration,,,,,-2.143 | -2.143,6.223 | 6.223,-10.32 | -10.32,6.035 | 6.035,0.5477 | 0.5477
+,Energy metabolism,,9.401 | 9.401,,,,,True,S21c_slope_differences_CR2,Duration,,,,,5.348 | 5.348,5.313 | 2.81,-18.4 | -25.75,29.09 | 36.45,0.5927 | 0.6117
+,Nutrient-related responses,,2.777 | 2.777,,,,,False,S21c_slope_differences_CR2,Duration,,,,,0.794 | 0.794,1.491 | 1.491,-16.06 | -16.06,17.65 | 17.65,0.8096 | 0.8096
+,Growth,,10.74 | 10.74,,,,,False,S21c_slope_differences_CR2,Particle size,,,,,-0.3501 | -0.3501,2.862 | 2.862,-35.47 | -35.47,34.77 | 34.77,0.9761 | 0.9761
+,Photosynthesis,,4.733 | 4.733,,,,,False,S21c_slope_differences_CR2,Particle size,,,,,-8.398 | -8.398,4.582 | 4.581,-20.91 | -20.91,4.11 | 4.111,0.1415 | 0.1415
+,ROS,,16.74 | 16.74,,,,,True,S21c_slope_differences_CR2,Particle size,,,,,-11.82 | -11.82,3.996 | 3.988,-58.3 | -58.34,34.66 | 34.7,0.5191 | 0.5192
+,Antioxidant defence,,3.932 | 3.932,,,,,True,S21c_slope_differences_CR2,Particle size,,,,,-6.793 | -6.793,5.3 | 5.182,-16.73 | -16.79,3.144 | 3.208,0.1413 | 0.1426
+,Energy metabolism,,nan | nan,,,,,False,S21c_slope_differences_CR2,Particle size,,,,,nan | nan,nan | nan,nan | nan,nan | nan,nan | nan
+,Nutrient-related responses,,7.697 | 7.697,,,,,True,S21c_slope_differences_CR2,Particle size,,,,,-4.184 | -4.184,2.648 | inf,-30.63 | -19.27,22.26 | 10.9,0.6291 | nan

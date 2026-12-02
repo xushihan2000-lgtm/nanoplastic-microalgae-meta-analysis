@@ -1,0 +1,7 @@
+Moderator,Unit,Habitat,n_effects,n_studies,raw_min,raw_median,raw_max
+Concentration,mg/L,freshwater,689,25,0.05,10,5000
+Concentration,mg/L,marine,598,15,0.05,10,2000
+Duration,d,freshwater,689,25,1,4,30
+Duration,d,marine,598,15,0.166666666666667,4,26
+Particle size,nm,freshwater,689,25,20,100,500
+Particle size,nm,marine,598,15,20,50,1000

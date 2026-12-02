@@ -1,0 +1,31 @@
+Analysis,Endpoint,contrast,pct_wrong_sign_weights
+Conventional,Growth,2.332816855790053,0
+Conventional,Photosynthesis,2.2006300705294985,0
+Conventional,ROS,2.769827621009739,0
+Conventional,Antioxidant defence,1.6169485670147437,0
+Conventional,Energy metabolism,6.043784038463644,0
+Conventional,Nutrient-related responses,-2.4033227190950206,0
+"g-dependent v, working rho = 0.3",Growth,-0.14184390162896165,2.586206896551724
+"g-dependent v, working rho = 0.3",Photosynthesis,-0.2877182767963914,4.899135446685879
+"g-dependent v, working rho = 0.3",ROS,-0.7621162837395147,1.7543859649122806
+"g-dependent v, working rho = 0.3",Antioxidant defence,-1.1387123473263867,10.33210332103321
+"g-dependent v, working rho = 0.3",Energy metabolism,2.5056072811043535,2.1739130434782608
+"g-dependent v, working rho = 0.3",Nutrient-related responses,-5.130607767701178,0
+"g-dependent v, working rho = 0.5",Growth,-0.5686764883619582,2.586206896551724
+"g-dependent v, working rho = 0.5",Photosynthesis,-0.8715285371592287,5.475504322766571
+"g-dependent v, working rho = 0.5",ROS,-1.329198798951932,1.7543859649122806
+"g-dependent v, working rho = 0.5",Antioxidant defence,-1.7293472103602958,11.439114391143912
+"g-dependent v, working rho = 0.5",Energy metabolism,2.663527372671105,2.1739130434782608
+"g-dependent v, working rho = 0.5",Nutrient-related responses,-5.979555640351796,0
+"g-dependent v, working rho = 0.7",Growth,-0.9420816417512972,2.586206896551724
+"g-dependent v, working rho = 0.7",Photosynthesis,-1.288073015439001,6.051873198847262
+"g-dependent v, working rho = 0.7",ROS,-1.9206597950932158,1.7543859649122806
+"g-dependent v, working rho = 0.7",Antioxidant defence,-2.1774684093898697,11.623616236162361
+"g-dependent v, working rho = 0.7",Energy metabolism,2.9834281294948175,4.3478260869565215
+"g-dependent v, working rho = 0.7",Nutrient-related responses,-6.672522862274394,0
+"g-dependent v, working rho = 0.9",Growth,-0.2258436411020107,1.7241379310344827
+"g-dependent v, working rho = 0.9",Photosynthesis,-0.7279092413916942,5.475504322766571
+"g-dependent v, working rho = 0.9",ROS,-0.9849086928968425,1.7543859649122806
+"g-dependent v, working rho = 0.9",Antioxidant defence,-2.2676048437227854,8.671586715867159
+"g-dependent v, working rho = 0.9",Energy metabolism,5.08785767889371,2.1739130434782608
+"g-dependent v, working rho = 0.9",Nutrient-related responses,-7.10670265242933,0

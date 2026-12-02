@@ -1,0 +1,4 @@
+Moderator,Unit,overlap_lower,overlap_upper,overlap_exists,pct_freshwater_in_overlap,pct_marine_in_overlap,n_effects_freshwater,n_effects_marine,n_studies_freshwater,n_studies_marine,raw_min_freshwater,raw_min_marine,raw_median_freshwater,raw_median_marine,raw_max_freshwater,raw_max_marine
+Concentration,mg/L,0.05,2000,TRUE,99.9,100,689,598,25,15,0.05,0.05,10,10,5000,2000
+Duration,d,1,26,TRUE,99.1,98.7,689,598,25,15,1,0.166666666666667,4,4,30,26
+Particle size,nm,20,500,TRUE,100,97.3,689,598,25,15,20,20,100,50,500,1000
